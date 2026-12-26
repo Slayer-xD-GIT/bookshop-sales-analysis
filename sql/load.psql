@@ -1,0 +1,5 @@
+-- Run using psql from the project root, only in a fresh bookshop_lab database.
+\set ON_ERROR_STOP on
+\ir 01_setup.sql
+\copy shop.raw_orders FROM 'data/raw_orders.csv' WITH (FORMAT csv, HEADER true)
+\ir 02_analysis.sql

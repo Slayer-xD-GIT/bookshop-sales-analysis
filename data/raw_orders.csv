@@ -1,0 +1,729 @@
+order_id,order_date,city,category,product,quantity,unit_price,unit_cost,discount_pct
+BS0138,2025-03-25,Sylhet,Fiction,River Stories,1,400,230,0
+BS0263,2025-06-02,Dhaka,Academic,Calculus,1,900,680,5
+BS0303,2025-06-26,Chattogram,Children,Animal Tales,3,300,150,5
+BS0231,2025-05-19,Khulna,Academic,Exam Guide,2,800,640,0
+BS0196,2025-04-30,Sylhet,Children,Animal Tales,2,300,150,15
+BS0326,2025-07-07,Chattogram,Children,Animal Tales,2,300,150,15
+BS0493,2025-10-01,Dhaka,Academic,Calculus,1,900,680,5
+BS0120,2025-03-15,Chattogram,Academic,Exam Guide,1,800,640,5
+BS0002,2025-01-03,Khulna,Academic,Calculus,2,900,680,5
+BS0668,2025-12-09,Chattogram,Technology,Learn SQL,2,1000,690,20
+BS0233,2025-05-20,Dhaka,Fiction,River Stories,2,400,230,5
+BS0492,2025-10-01,Dhaka,Fiction,River Stories,4,400,230,5
+BS0435,2025-09-05,Sylhet,Fiction,Night Train,3,500,290,5
+BS0574,2025-11-06,Dhaka,Fiction,River Stories,1,400,230,0
+BS0659,2025-12-05,Chattogram,Technology,Learn SQL,1,1000,690,15
+BS0696,2025-12-21,Chattogram,Academic,Calculus,2,900,680,20
+BS0404,2025-08-17,Chattogram,Fiction,River Stories,1,400,230,15
+BS0374,2025-08-05,Chattogram,Academic,Calculus,2,900,680,0
+BS0003,2025-01-04,Sylhet,Academic,Exam Guide,2,800,640,10
+BS0029,2025-01-22,Chattogram,Fiction,River Stories,3,400,230,0
+BS0671,2025-12-10,Sylhet,Technology,Excel Basics,1,700,470,20
+BS0058,2025-02-07,Chattogram,Fiction,Night Train,4,500,290,0
+BS0318,2025-07-02,Khulna,Academic,Exam Guide,1,800,640,5
+BS0461,2025-09-18,Chattogram,Academic,Exam Guide,2,800,640,10
+BS0243,2025-05-28,Dhaka,Academic,Calculus,1,900,680,10
+BS0571,2025-11-05,Dhaka,Fiction,Night Train,3,500,290,0
+BS0093,2025-03-01,Khulna,Technology,Excel Basics,1,700,470,5
+BS0447,2025-09-11,Dhaka,Children,Science Kit,2,500,260,10
+BS0386,2025-08-09,Dhaka,Technology,Excel Basics,2,700,470,0
+BS0396,2025-08-12,Khulna,Technology,Learn SQL,4,1000,690,5
+BS0714,2025-12-28,Dhaka,Children,Science Kit,1,500,260,20
+BS0661,2025-12-07,Dhaka,Children,Animal Tales,3,300,150,20
+BS0417,2025-08-25,Dhaka,Children,Science Kit,2,500,260,10
+BS0517,2025-10-11,Dhaka,Technology,Learn SQL,2,1000,690,15
+BS0012,2025-01-12,Dhaka,Technology,Learn SQL,2,1000,690,5
+BS0588,2025-11-13,Chattogram,Fiction,River Stories,1,400,230,0
+BS0005,2025-01-04,Sylhet,Children,Science Kit,2,500,260,15
+BS0082,2025-02-20,Sylhet,Children,Animal Tales,3,300,150,0
+BS0664,2025-12-08,Dhaka,Children,Science Kit,4,500,260,10
+BS0230,2025-05-19,Dhaka,Academic,Exam Guide,4,800,640,0
+BS0719,2025-12-31,Dhaka,Fiction,River Stories,1,400,230,10
+BS0071,2025-02-13,Chattogram,Children,Science Kit,2,500,260,5
+BS0351,2025-07-22,Sylhet,Academic,Calculus,1,900,680,15
+BS0094,2025-03-01,Sylhet,Technology,Learn SQL,1,1000,690,0
+BS0070,2025-02-13,Chattogram,Children,Animal Tales,2,300,150,0
+BS0345,2025-07-18,Sylhet,Technology,Excel Basics,2,700,470,15
+BS0201,2025-05-01,Sylhet,Technology,Excel Basics,2,700,470,0
+BS0624,2025-11-24,Sylhet,Academic,Calculus,1,900,680,15
+BS0437,2025-09-07,Dhaka,Technology,Learn SQL,1,1000,690,0
+BS0426,2025-08-29,Chattogram,Fiction,Night Train,2,500,290,5
+BS0065,2025-02-10,Dhaka,Academic,Calculus,1,900,680,0
+BS0687,2025-12-16,Chattogram,Children,Animal Tales,4,300,150,15
+BS0336,2025-07-13,Dhaka,Fiction,Night Train,2,500,290,15
+BS0149,2025-03-31,Chattogram,Children,Animal Tales,1,300,150,0
+BS0253,2025-05-31,Sylhet,Academic,Calculus,1,900,680,10
+BS0408,2025-08-19,Dhaka,Children,Science Kit,2,500,260,0
+BS0287,2025-06-17,Sylhet,Fiction,River Stories,3,400,230,0
+BS0405,2025-08-17,Dhaka,Children,Science Kit,4,500,260,5
+BS0720,2025-12-31,Sylhet,Academic,Exam Guide,4,800,640,20
+BS0035,2025-01-24,Chattogram,Academic,Calculus,1,900,680,5
+BS0523,2025-10-13,Dhaka,Academic,Exam Guide,1,800,640,5
+BS0381,2025-08-07,Dhaka,Children,Animal Tales,1,300,150,5
+BS0194,2025-04-30,Chattogram,Fiction,River Stories,1,400,230,15
+BS0406,2025-08-18,Dhaka,Technology,Learn SQL,2,1000,690,15
+BS0654,2025-12-04,Dhaka,Fiction,Night Train,1,500,290,10
+BS0290,2025-06-21,Chattogram,Fiction,River Stories,3,400,230,5
+BS0367,2025-08-01,Dhaka,Technology,Excel Basics,2,700,470,5
+BS0384,2025-08-08,Dhaka,Technology,Learn SQL,1,1000,690,5
+BS0411,2025-08-21,Khulna,Fiction,River Stories,1,400,230,5
+BS0357,2025-07-24,Dhaka,Academic,Calculus,1,900,680,0
+BS0158,2025-04-05,Dhaka,Fiction,Night Train,1,500,290,0
+BS0364,2025-07-31,Dhaka,Children,Animal Tales,3,300,150,5
+BS0418,2025-08-25,Chattogram,Academic,Exam Guide,2,800,640,15
+BS0296,2025-06-23,Sylhet,Fiction,Night Train,1,500,290,5
+BS0018,2025-01-16,Chattogram,Children,Science Kit,2,500,260,15
+BS0723,2025-01-04,Chattogram,Fiction,River Stories,1,400,230,110
+BS0102,2025-03-05,Chattogram,Children,Science Kit,3,500,260,15
+BS0542,2025-10-26,Sylhet,Technology,Excel Basics,3,700,470,0
+BS0286,2025-06-17,Chattogram,Academic,Calculus,2,900,680,10
+BS0425,2025-08-29,Dhaka,Technology,Excel Basics,1,700,470,0
+BS0141,2025-03-26,Khulna,Fiction,Night Train,1,500,290,10
+BS0256,2025-06-01,Chattogram,Fiction,River Stories,1,400,230,5
+BS0382,2025-08-07,Dhaka,Fiction,Night Train,2,500,290,0
+BS0069,2025-02-13,Dhaka,Children,Science Kit,1,500,260,15
+BS0358,2025-07-25,Dhaka,Academic,Exam Guide,4,800,640,15
+BS0483,2025-09-28,Dhaka,Fiction,River Stories,3,400,230,5
+BS0039,2025-01-26,Dhaka,Technology,Excel Basics,2,700,470,5
+BS0541,2025-10-25,Chattogram,Technology,Learn SQL,1,1000,690,5
+BS0024,2025-01-18,Dhaka,Academic,Exam Guide,1,800,640,15
+BS0245,2025-05-29,Sylhet,Children,Animal Tales,1,300,150,15
+BS0567,2025-11-03,Dhaka,Children,Science Kit,1,500,260,5
+BS0556,2025-10-31,Chattogram,Academic,Calculus,1,900,680,0
+BS0703,2025-12-24,Chattogram,Academic,Calculus,2,900,680,20
+BS0441,2025-09-08,Dhaka,Fiction,River Stories,1,400,230,5
+BS0184,2025-04-24,Dhaka,Technology,Learn SQL,1,1000,690,0
+BS0472,2025-09-23,Dhaka,Children,Animal Tales,1,300,150,5
+BS0631,2025-11-29,Khulna,Children,Animal Tales,2,300,150,5
+BS0445,2025-09-10,Dhaka,Academic,Exam Guide,4,800,640,0
+BS0224,2025-05-14,Khulna,Technology,Learn SQL,2,1000,690,0
+BS0011,2025-01-11,Dhaka,Fiction,Night Train,1,500,290,0
+BS0267,2025-06-06,Dhaka,Fiction,Night Train,3,500,290,5
+BS0153,2025-04-03,Chattogram,Children,Animal Tales,4,300,150,10
+BS0054,2025-02-05,Dhaka,Academic,Exam Guide,3,800,640,0
+BS0297,2025-06-23,Dhaka,Children,Animal Tales,2,300,150,5
+BS0222,2025-05-14,Dhaka,Fiction,River Stories,1,400,230,5
+BS0115,2025-03-11,Dhaka,Academic,Calculus,2,900,680,15
+BS0557,2025-10-31,Dhaka,Academic,Exam Guide,1,800,640,5
+BS0614,2025-11-20,Sylhet,Fiction,Night Train,2,500,290,0
+BS0470,2025-09-22,Dhaka,Children,Animal Tales,1,300,150,5
+BS0452,2025-09-13,Sylhet,Children,Science Kit,1,500,260,5
+BS0177,2025-04-19,Chattogram,Children,Science Kit,1,500,260,5
+BS0618,2025-11-23,Dhaka,Fiction,Night Train,2,500,290,15
+BS0295,2025-06-23,Khulna,Children,Science Kit,1,500,260,0
+BS0698,2025-12-22,Khulna,Children,Science Kit,4,500,260,10
+BS0438,2025-09-07,Dhaka,Academic,Calculus,2,900,680,10
+BS0005,2025-01-04,Sylhet,Children,Science Kit,2,500,260,15
+BS0680,2025-12-13,Chattogram,Academic,Calculus,3,900,680,15
+BS0236,2025-05-22,Chattogram,Academic,Calculus,1,900,680,0
+BS0704,2025-12-24,Chattogram,Fiction,River Stories,4,400,230,10
+BS0623,2025-11-24,Sylhet,Academic,Calculus,1,900,680,10
+BS0315,2025-07-02,Chattogram,Children,Science Kit,1,500,260,5
+BS0022,2025-01-18,Chattogram,Academic,Exam Guide,4,800,640,0
+BS0210,2025-05-04,Chattogram,Fiction,River Stories,1,400,230,15
+BS0444,2025-09-10,Chattogram,Fiction,Night Train,4,500,290,15
+BS0238,2025-05-24,Dhaka,Children,Animal Tales,4,300,150,0
+BS0362,2025-07-30,Dhaka,Children,Science Kit,1,500,260,0
+BS0084,2025-02-22,Dhaka,Technology,Excel Basics,1,700,470,10
+BS0017,2025-01-16,Chattogram,Children,Animal Tales,2,300,150,5
+BS0608,2025-11-17,Dhaka,Fiction,River Stories,3,400,230,15
+BS0219,2025-05-11,Sylhet,Fiction,River Stories,1,400,230,0
+BS0239,2025-05-26,Chattogram,Academic,Calculus,4,900,680,0
+BS0482,2025-09-27,Dhaka,Children,Science Kit,4,500,260,5
+BS0503,2025-10-06,Khulna,Fiction,Night Train,4,500,290,0
+BS0255,2025-06-01,Khulna,Academic,Calculus,2,900,680,5
+BS0681,2025-12-15,Sylhet,Children,Science Kit,3,500,260,15
+BS0572,2025-11-06,Chattogram,Technology,Excel Basics,4,700,470,5
+BS0329,2025-07-09,Sylhet,Technology,Learn SQL,1,1000,690,5
+BS0031,2025-01-22,Chattogram,Academic,Calculus,1,900,680,10
+BS0079,2025-02-18,Sylhet,Children,Animal Tales,3,300,150,10
+BS0067,2025-02-11,Chattogram,Academic,Calculus,1,900,680,0
+BS0529,2025-10-18,Chattogram,Academic,Calculus,4,900,680,5
+BS0063,2025-02-09,Chattogram,Technology,Learn SQL,1,1000,690,5
+BS0008,2025-01-08,Sylhet,Technology,Learn SQL,3,1000,690,10
+BS0338,2025-07-15,Dhaka,Children,Science Kit,2,500,260,5
+BS0076,2025-02-16,Sylhet,Academic,Calculus,4,900,680,0
+BS0045,2025-02-01,Sylhet,Technology,Learn SQL,1,1000,690,10
+BS0569,2025-11-05,Chattogram,Children,Animal Tales,1,300,150,5
+BS0598,2025-11-15,Khulna,Fiction,Night Train,2,500,290,0
+BS0587,2025-11-12,Chattogram,Academic,Exam Guide,1,800,640,0
+BS0612,2025-11-19,Khulna,Technology,Excel Basics,1,700,470,15
+BS0283,2025-06-14,Chattogram,Academic,Exam Guide,3,800,640,5
+BS0423,2025-08-27,Dhaka,Children,Animal Tales,2,300,150,5
+BS0708,2025-12-26,Dhaka,Technology,Excel Basics,4,700,470,20
+BS0448,2025-09-11,Chattogram,Academic,Calculus,1,900,680,0
+BS0170,2025-04-13,Dhaka,Technology,Excel Basics,4,700,470,15
+BS0108,2025-03-09,Sylhet,Academic,Exam Guide,1,800,640,0
+BS0633,2025-11-29,Khulna,Technology,Learn SQL,2,1000,690,5
+BS0198,2025-04-30,Chattogram,Fiction,River Stories,4,400,230,5
+BS0514,2025-10-10,Dhaka,Technology,Excel Basics,1,700,470,15
+BS0602,2025-11-15,Chattogram,Children,Science Kit,2,500,260,15
+BS0311,2025-06-30,Dhaka,Fiction,River Stories,3,400,230,5
+BS0595,2025-11-14,Dhaka,Fiction,Night Train,4,500,290,0
+BS0285,2025-06-17,Khulna,Fiction,Night Train,1,500,290,10
+BS0372,2025-08-05,Dhaka,Technology,Learn SQL,2,1000,690,15
+BS0188,2025-04-26,Chattogram,Academic,Exam Guide,1,800,640,10
+BS0144,2025-03-27,Dhaka,Technology,Learn SQL,2,1000,690,0
+BS0676,2025-12-11,Sylhet,Technology,Excel Basics,2,700,470,10
+BS0189,2025-04-27,Dhaka,Academic,Exam Guide,2,800,640,0
+BS0506,2025-10-07,Khulna,Children,Animal Tales,4,300,150,5
+BS0060,2025-02-08,Chattogram,Academic,Calculus,2,900,680,0
+BS0248,2025-05-30,Dhaka,Technology,Learn SQL,1,1000,690,0
+BS0207,2025-05-04,Dhaka,Fiction,Night Train,3,500,290,10
+BS0352,2025-07-22,Dhaka,Children,Science Kit,3,500,260,5
+BS0293,2025-06-22,Khulna,Fiction,River Stories,1,400,230,15
+BS0112,2025-03-10,Chattogram,Fiction,Night Train,4,500,290,0
+BS0521,2025-10-13,Chattogram,Children,Science Kit,2,500,260,5
+BS0208,2025-05-04,Sylhet,Fiction,Night Train,4,500,290,5
+BS0123,2025-03-17,Dhaka,Fiction,Night Train,4,500,290,15
+BS0305,2025-06-27,Sylhet,Children,Science Kit,2,500,260,5
+BS0721,2025-01-03,Khulna,Academic,Calculus,0,900,680,5
+BS0677,2025-12-12,Dhaka,Academic,Exam Guide,1,800,640,20
+BS0455,2025-09-15,Dhaka,Fiction,Night Train,1,500,290,0
+BS0193,2025-04-29,Dhaka,Children,Science Kit,3,500,260,0
+BS0370,2025-08-03,Dhaka,Technology,Excel Basics,2,700,470,5
+BS0389,2025-08-11,Sylhet,Fiction,River Stories,3,400,230,10
+BS0407,2025-08-18,Dhaka,Fiction,River Stories,1,400,230,0
+BS0630,2025-11-29,Chattogram,Children,Science Kit,3,500,260,0
+BS0032,2025-01-23,Sylhet,Academic,Calculus,1,900,680,5
+BS0530,2025-10-20,Chattogram,Children,Animal Tales,2,300,150,0
+BS0649,2025-12-02,Chattogram,Fiction,River Stories,4,400,230,15
+BS0169,2025-04-13,Chattogram,Fiction,River Stories,1,400,230,10
+BS0316,2025-07-02,Dhaka,Fiction,Night Train,1,500,290,5
+BS0433,2025-09-03,Sylhet,Fiction,Night Train,1,500,290,5
+BS0565,2025-11-02,Dhaka,Children,Science Kit,2,500,260,15
+BS0312,2025-07-01,Dhaka,Technology,Excel Basics,4,700,470,0
+BS0206,2025-05-03,Dhaka,Children,Animal Tales,2,300,150,0
+BS0269,2025-06-07,Chattogram,Children,Science Kit,2,500,260,0
+BS0648,2025-12-02,Sylhet,Academic,Calculus,1,900,680,10
+BS0674,2025-12-11,Chattogram,Children,Animal Tales,3,300,150,10
+BS0317,2025-07-02,Dhaka,Fiction,Night Train,2,500,290,0
+BS0103,2025-03-06,Khulna,Technology,Learn SQL,2,1000,690,10
+BS0225,2025-05-15,Dhaka,Children,Animal Tales,1,300,150,0
+BS0332,2025-07-10,Khulna,Fiction,River Stories,2,400,230,0
+BS0200,2025-05-01,Chattogram,Fiction,Night Train,3,500,290,5
+BS0446,2025-09-10,Khulna,Fiction,Night Train,3,500,290,5
+BS0484,2025-09-28,Dhaka,Children,Animal Tales,1,300,150,5
+BS0330,2025-07-09,Khulna,Children,Science Kit,3,500,260,5
+BS0449,2025-09-12,Khulna,Fiction,Night Train,2,500,290,15
+BS0413,2025-08-23,Dhaka,Academic,Exam Guide,3,800,640,5
+BS0702,2025-12-23,Dhaka,Fiction,Night Train,2,500,290,15
+BS0306,2025-06-27,Chattogram,Academic,Calculus,1,900,680,15
+BS0104,2025-03-07,Dhaka,Academic,Calculus,1,900,680,0
+BS0604,2025-11-15,Dhaka,Children,Science Kit,1,500,260,5
+BS0325,2025-07-06,Dhaka,Children,Animal Tales,1,300,150,0
+BS0182,2025-04-23,Sylhet,Academic,Exam Guide,1,800,640,0
+BS0552,2025-10-28,Dhaka,Fiction,River Stories,1,400,230,0
+BS0064,2025-02-10,Chattogram,Academic,Calculus,2,900,680,5
+BS0187,2025-04-26,Chattogram,Academic,Exam Guide,2,800,640,10
+BS0165,2025-04-09,Dhaka,Academic,Exam Guide,2,800,640,0
+BS0409,2025-08-20,Sylhet,Fiction,Night Train,1,500,290,0
+BS0528,2025-10-17,Dhaka,Fiction,River Stories,3,400,230,5
+BS0684,2025-12-15,Khulna,Fiction,Night Train,2,500,290,15
+BS0061,2025-02-08,Sylhet,Fiction,River Stories,2,400,230,0
+BS0260,2025-06-02,Dhaka,Children,Animal Tales,1,300,150,5
+BS0121,2025-03-16,Dhaka,Academic,Exam Guide,1,800,640,5
+BS0307,2025-06-27,Khulna,Fiction,Night Train,1,500,290,15
+BS0019,2025-01-16,Chattogram,Fiction,River Stories,1,400,230,5
+BS0650,2025-12-02,Dhaka,Fiction,Night Train,1,500,290,20
+BS0217,2025-05-10,Dhaka,Children,Animal Tales,1,300,150,0
+BS0458,2025-09-17,Dhaka,Fiction,River Stories,1,400,230,15
+BS0164,2025-04-07,Dhaka,Academic,Exam Guide,4,800,640,5
+BS0628,2025-11-26,Khulna,Academic,Exam Guide,1,800,640,5
+BS0488,2025-09-29,Dhaka,Fiction,Night Train,1,500,290,5
+BS0213,2025-05-06,Khulna,Children,Animal Tales,2,300,150,5
+BS0034,2025-01-24,Dhaka,Technology,Excel Basics,1,700,470,0
+BS0412,2025-08-22,Sylhet,Fiction,Night Train,1,500,290,0
+BS0080,2025-02-19,Dhaka,Fiction,River Stories,2,400,230,0
+BS0400,2025-08-16,Dhaka,Fiction,Night Train,1,500,290,5
+BS0304,2025-06-26,Dhaka,Academic,Calculus,1,900,680,15
+BS0191,2025-04-28,Dhaka,Technology,Learn SQL,1,1000,690,0
+BS0700,2025-12-22,Dhaka,Academic,Exam Guide,1,800,640,20
+BS0548,2025-10-27,Khulna,Academic,Exam Guide,3,800,640,0
+BS0025,2025-01-19,Sylhet,Academic,Calculus,1,900,680,5
+BS0001,2025-01-01,Dhaka,Academic,Exam Guide,4,800,640,10
+BS0579,2025-11-10,Chattogram,Children,Animal Tales,2,300,150,10
+BS0504,2025-10-07,Sylhet,Fiction,Night Train,1,500,290,5
+BS0040,2025-01-27,Dhaka,Technology,Learn SQL,1,1000,690,0
+BS0465,2025-09-19,Dhaka,Academic,Calculus,4,900,680,5
+BS0322,2025-07-04,Sylhet,Academic,Calculus,1,900,680,5
+BS0211,2025-05-05,Dhaka,Technology,Learn SQL,1,1000,690,10
+BS0509,2025-10-09,Chattogram,Technology,Excel Basics,1,700,470,15
+BS0666,2025-12-09,Dhaka,Fiction,River Stories,1,400,230,10
+BS0262,2025-06-02,Dhaka,Technology,Learn SQL,1,1000,690,10
+BS0442,2025-09-09,Chattogram,Academic,Calculus,3,900,680,10
+BS0707,2025-12-26,Chattogram,Fiction,River Stories,1,400,230,10
+BS0346,2025-07-18,Chattogram,Fiction,River Stories,1,400,230,15
+BS0172,2025-04-15,Dhaka,Academic,Exam Guide,2,800,640,5
+BS0678,2025-12-12,Dhaka,Fiction,River Stories,1,400,230,15
+BS0398,2025-08-13,Dhaka,Fiction,Night Train,2,500,290,10
+BS0609,2025-11-17,Chattogram,Fiction,River Stories,3,400,230,15
+BS0519,2025-10-12,Dhaka,Fiction,River Stories,3,400,230,5
+BS0646,2025-12-02,Dhaka,Fiction,River Stories,4,400,230,20
+BS0105,2025-03-08,Khulna,Technology,Excel Basics,1,700,470,5
+BS0663,2025-12-07,Dhaka,Fiction,Night Train,1,500,290,10
+BS0583,2025-11-11,Dhaka,Academic,Exam Guide,1,800,640,0
+BS0006,2025-01-07,Dhaka,Technology,Learn SQL,2,1000,690,0
+BS0114,2025-03-11,Dhaka,Technology,Learn SQL,3,1000,690,5
+BS0584,2025-11-11,Dhaka,Academic,Calculus,1,900,680,15
+BS0229,2025-05-18,Chattogram,Fiction,River Stories,1,400,230,0
+BS0591,2025-11-13,Sylhet,Children,Science Kit,2,500,260,5
+BS0339,2025-07-15,Sylhet,Academic,Exam Guide,1,800,640,10
+BS0036,2025-01-25,Dhaka,Fiction,River Stories,2,400,230,10
+BS0340,2025-07-15,Dhaka,Technology,Learn SQL,2,1000,690,0
+BS0249,2025-05-30,Chattogram,Academic,Calculus,1,900,680,15
+BS0443,2025-09-09,Chattogram,Academic,Calculus,2,900,680,0
+BS0156,2025-04-05,Chattogram,Academic,Calculus,3,900,680,10
+BS0675,2025-12-11,Khulna,Fiction,River Stories,2,400,230,15
+BS0516,2025-10-11,Sylhet,Academic,Exam Guide,1,800,640,0
+BS0576,2025-11-07,Dhaka,Fiction,River Stories,1,400,230,5
+BS0424,2025-08-28,Khulna,Children,Animal Tales,2,300,150,5
+BS0606,2025-11-17,Dhaka,Academic,Calculus,1,900,680,0
+BS0690,2025-12-18,Dhaka,Children,Animal Tales,1,300,150,20
+BS0518,2025-10-11,Dhaka,Academic,Calculus,1,900,680,15
+BS0499,2025-10-05,Sylhet,Fiction,Night Train,4,500,290,5
+BS0603,2025-11-15,Sylhet,Fiction,Night Train,1,500,290,10
+BS0496,2025-10-03,Khulna,Fiction,Night Train,2,500,290,15
+BS0460,2025-09-17,Chattogram,Children,Animal Tales,2,300,150,10
+BS0667,2025-12-09,Sylhet,Fiction,River Stories,1,400,230,20
+BS0309,2025-06-28,Dhaka,Children,Animal Tales,4,300,150,5
+BS0526,2025-10-15,Chattogram,Academic,Calculus,1,900,680,15
+BS0534,2025-10-23,Sylhet,Technology,Learn SQL,3,1000,690,0
+BS0620,2025-11-23,Khulna,Fiction,Night Train,3,500,290,5
+BS0371,2025-08-03,Dhaka,Fiction,Night Train,3,500,290,5
+BS0226,2025-05-15,Sylhet,Technology,Learn SQL,2,1000,690,15
+BS0524,2025-10-13,Chattogram,Children,Animal Tales,1,300,150,0
+BS0197,2025-04-30,Dhaka,Children,Animal Tales,1,300,150,5
+BS0055,2025-02-06,Chattogram,Children,Animal Tales,3,300,150,5
+BS0124,2025-03-17,Dhaka,Fiction,Night Train,1,500,290,5
+BS0561,2025-11-01,Chattogram,Academic,Calculus,1,900,680,5
+BS0100,2025-03-04,Chattogram,Academic,Calculus,1,900,680,10
+BS0254,2025-06-01,Chattogram,Technology,Excel Basics,1,700,470,5
+BS0485,2025-09-28,Chattogram,Academic,Exam Guide,2,800,640,5
+BS0393,2025-08-12,Chattogram,Children,Animal Tales,2,300,150,15
+BS0214,2025-05-06,Sylhet,Children,Animal Tales,2,300,150,10
+BS0692,2025-12-19,Dhaka,Children,Science Kit,1,500,260,20
+BS0651,2025-12-03,Chattogram,Academic,Calculus,2,900,680,20
+BS0498,2025-10-04,Chattogram,Fiction,Night Train,1,500,290,10
+BS0319,2025-07-02,Dhaka,Technology,Learn SQL,1,1000,690,0
+BS0607,2025-11-17,Khulna,Academic,Calculus,3,900,680,0
+BS0195,2025-04-30,Sylhet,Children,Science Kit,2,500,260,10
+BS0146,2025-03-28,Chattogram,Technology,Excel Basics,1,700,470,5
+BS0553,2025-10-29,Sylhet,Children,Animal Tales,1,300,150,0
+BS0706,2025-12-26,Dhaka,Academic,Calculus,1,900,680,10
+BS0533,2025-10-22,Sylhet,Children,Animal Tales,2,300,150,0
+BS0136,2025-03-24,Dhaka,Technology,Learn SQL,2,1000,690,10
+BS0380,2025-08-07,Dhaka,Fiction,Night Train,4,500,290,10
+BS0246,2025-05-30,Khulna,Technology,Excel Basics,2,700,470,0
+BS0047,2025-02-02,Khulna,Fiction,River Stories,1,400,230,0
+BS0212,2025-05-05,Dhaka,Academic,Calculus,3,900,680,15
+BS0291,2025-06-21,Khulna,Fiction,Night Train,1,500,290,5
+BS0682,2025-12-15,Sylhet,Academic,Calculus,1,900,680,20
+BS0577,2025-11-08,Dhaka,Fiction,River Stories,2,400,230,0
+BS0415,2025-08-23,Chattogram,Technology,Excel Basics,1,700,470,0
+BS0391,2025-08-11,Sylhet,Children,Science Kit,2,500,260,5
+BS0202,2025-05-01,Sylhet,Technology,Learn SQL,1,1000,690,0
+BS0132,2025-03-21,Khulna,Fiction,River Stories,1,400,230,0
+BS0581,2025-11-10,Khulna,Fiction,River Stories,1,400,230,5
+BS0558,2025-10-31,Chattogram,Technology,Excel Basics,1,700,470,15
+BS0328,2025-07-08,Chattogram,Fiction,River Stories,4,400,230,10
+BS0392,2025-08-11,Dhaka,Fiction,River Stories,4,400,230,10
+BS0474,2025-09-24,Dhaka,Academic,Exam Guide,2,800,640,0
+BS0228,2025-05-17,Khulna,Academic,Exam Guide,2,800,640,5
+BS0363,2025-07-30,Dhaka,Technology,Excel Basics,4,700,470,0
+BS0388,2025-08-11,Khulna,Fiction,Night Train,2,500,290,0
+BS0662,2025-12-07,Chattogram,Children,Science Kit,3,500,260,20
+BS0580,2025-11-10,Khulna,Fiction,River Stories,3,400,230,5
+BS0341,2025-07-15,Dhaka,Technology,Excel Basics,3,700,470,0
+BS0001,2025-01-01,Dhaka,Academic,Exam Guide,4,800,640,10
+BS0611,2025-11-18,Dhaka,Fiction,River Stories,1,400,230,15
+BS0717,2025-12-29,Sylhet,Technology,Excel Basics,1,700,470,20
+BS0159,2025-04-06,Dhaka,Fiction,River Stories,4,400,230,5
+BS0538,2025-10-24,Dhaka,Technology,Learn SQL,2,1000,690,5
+BS0709,2025-12-27,Chattogram,Fiction,River Stories,1,400,230,10
+BS0299,2025-06-24,Khulna,Technology,Learn SQL,3,1000,690,10
+BS0308,2025-06-28,Dhaka,Children,Animal Tales,4,300,150,5
+BS0543,2025-10-26,Dhaka,Fiction,Night Train,1,500,290,0
+BS0321,2025-07-03,Chattogram,Fiction,River Stories,1,400,230,10
+BS0276,2025-06-12,Dhaka,Children,Science Kit,3,500,260,0
+BS0110,2025-03-10,Dhaka,Children,Animal Tales,4,300,150,5
+BS0126,2025-03-18,Chattogram,Academic,Exam Guide,4,800,640,5
+BS0129,2025-03-21,Chattogram,Academic,Calculus,1,900,680,10
+BS0183,2025-04-24,Chattogram,Children,Science Kit,1,500,260,5
+BS0693,2025-12-20,Khulna,Academic,Exam Guide,1,800,640,20
+BS0613,2025-11-20,Dhaka,Fiction,River Stories,4,400,230,15
+BS0658,2025-12-05,Chattogram,Academic,Calculus,4,900,680,20
+BS0617,2025-11-23,Dhaka,Children,Science Kit,1,500,260,0
+BS0227,2025-05-15,Dhaka,Technology,Learn SQL,4,1000,690,0
+BS0653,2025-12-04,Dhaka,Technology,Learn SQL,1,1000,690,10
+BS0349,2025-07-20,Dhaka,Children,Science Kit,1,500,260,0
+BS0589,2025-11-13,Dhaka,Fiction,Night Train,1,500,290,10
+BS0688,2025-12-16,Dhaka,Academic,Calculus,1,900,680,10
+BS0279,2025-06-13,Dhaka,Fiction,Night Train,1,500,290,15
+BS0007,2025-01-07,Chattogram,Fiction,Night Train,1,500,290,15
+BS0294,2025-06-22,Khulna,Academic,Exam Guide,1,800,640,5
+BS0176,2025-04-19,Dhaka,Fiction,Night Train,4,500,290,0
+BS0098,2025-03-04,Chattogram,Fiction,Night Train,1,500,290,0
+BS0652,2025-12-03,Khulna,Fiction,River Stories,2,400,230,20
+BS0298,2025-06-24,Dhaka,Academic,Calculus,4,900,680,5
+BS0597,2025-11-14,Chattogram,Fiction,River Stories,4,400,230,5
+BS0399,2025-08-15,Dhaka,Technology,Excel Basics,3,700,470,0
+BS0434,2025-09-04,Khulna,Academic,Calculus,2,900,680,5
+BS0459,2025-09-17,Chattogram,Technology,Learn SQL,3,1000,690,5
+BS0223,2025-05-14,Dhaka,Technology,Learn SQL,3,1000,690,10
+BS0131,2025-03-21,Chattogram,Academic,Calculus,1,900,680,10
+BS0010,2025-01-10,Sylhet,Academic,Exam Guide,2,800,640,5
+BS0601,2025-11-15,Dhaka,Academic,Calculus,1,900,680,0
+BS0337,2025-07-14,Khulna,Technology,Excel Basics,2,700,470,5
+BS0562,2025-11-02,Dhaka,Technology,Learn SQL,1,1000,690,5
+BS0673,2025-12-11,Dhaka,Technology,Excel Basics,1,700,470,20
+BS0284,2025-06-17,Chattogram,Fiction,River Stories,3,400,230,5
+BS0301,2025-06-24,Sylhet,Children,Science Kit,1,500,260,15
+BS0147,2025-03-29,Dhaka,Academic,Exam Guide,2,800,640,0
+BS0259,2025-06-02,Chattogram,Fiction,Night Train,1,500,290,15
+BS0592,2025-11-13,Dhaka,Children,Animal Tales,2,300,150,5
+BS0072,2025-02-15,Dhaka,Academic,Exam Guide,3,800,640,5
+BS0075,2025-02-15,Sylhet,Children,Science Kit,4,500,260,5
+BS0258,2025-06-02,Dhaka,Children,Science Kit,2,500,260,10
+BS0092,2025-02-28,Dhaka,Children,Science Kit,1,500,260,15
+BS0454,2025-09-14,Khulna,Fiction,Night Train,2,500,290,5
+BS0043,2025-01-31,Chattogram,Fiction,River Stories,3,400,230,10
+BS0026,2025-01-19,Chattogram,Academic,Exam Guide,4,800,640,5
+BS0575,2025-11-07,Sylhet,Fiction,River Stories,2,400,230,5
+BS0670,2025-12-09,Dhaka,Children,Science Kit,2,500,260,20
+BS0154,2025-04-04,Khulna,Children,Animal Tales,1,300,150,0
+BS0563,2025-11-02,Chattogram,Academic,Exam Guide,2,800,640,5
+BS0489,2025-09-29,Dhaka,Children,Science Kit,4,500,260,10
+BS0439,2025-09-08,Chattogram,Technology,Learn SQL,3,1000,690,0
+BS0467,2025-09-19,Khulna,Technology,Excel Basics,3,700,470,15
+BS0505,2025-10-07,Chattogram,Fiction,River Stories,2,400,230,5
+BS0453,2025-09-14,Dhaka,Fiction,River Stories,2,400,230,0
+BS0722,2025-01-04,,Academic,Exam Guide,2,800,640,10
+BS0324,2025-07-05,Sylhet,Fiction,River Stories,2,400,230,10
+BS0106,2025-03-08,Chattogram,Fiction,Night Train,1,500,290,10
+BS0520,2025-10-12,Dhaka,Academic,Exam Guide,2,800,640,0
+BS0272,2025-06-09,Sylhet,Academic,Exam Guide,1,800,640,5
+BS0361,2025-07-29,Khulna,Children,Animal Tales,1,300,150,0
+BS0097,2025-03-03,Dhaka,Children,Animal Tales,1,300,150,0
+BS0634,2025-11-30,Chattogram,Academic,Exam Guide,1,800,640,5
+BS0099,2025-03-04,Chattogram,Fiction,River Stories,1,400,230,10
+BS0471,2025-09-23,Khulna,Academic,Calculus,2,900,680,5
+BS0638,2025-12-01,Dhaka,Fiction,Night Train,3,500,290,10
+BS0402,2025-08-17,Dhaka,Fiction,River Stories,1,400,230,0
+BS0163,2025-04-07,Dhaka,Children,Animal Tales,3,300,150,0
+BS0143,2025-03-27,Chattogram,Technology,Excel Basics,3,700,470,0
+BS0152,2025-04-03,Khulna,Fiction,River Stories,2,400,230,5
+BS0636,2025-11-30,Khulna,Children,Animal Tales,1,300,150,0
+BS0479,2025-09-26,Dhaka,Children,Science Kit,4,500,260,5
+BS0353,2025-07-22,Chattogram,Children,Animal Tales,1,300,150,5
+BS0450,2025-09-13,Sylhet,Academic,Calculus,1,900,680,15
+BS0639,2025-12-01,Chattogram,Technology,Learn SQL,3,1000,690,15
+BS0140,2025-03-26,Sylhet,Children,Animal Tales,1,300,150,5
+BS0300,2025-06-24,Chattogram,Technology,Excel Basics,2,700,470,5
+BS0555,2025-10-30,Dhaka,Technology,Learn SQL,3,1000,690,5
+BS0056,2025-02-06,Dhaka,Children,Science Kit,1,500,260,0
+BS0451,2025-09-13,Dhaka,Technology,Excel Basics,2,700,470,0
+BS0155,2025-04-05,Dhaka,Fiction,River Stories,2,400,230,5
+BS0360,2025-07-28,Dhaka,Fiction,River Stories,1,400,230,5
+BS0059,2025-02-07,Dhaka,Academic,Calculus,2,900,680,0
+BS0540,2025-10-25,Chattogram,Academic,Exam Guide,2,800,640,5
+BS0089,2025-02-24,Sylhet,Academic,Calculus,1,900,680,5
+BS0390,2025-08-11,Khulna,Academic,Calculus,1,900,680,0
+BS0554,2025-10-30,Dhaka,Academic,Exam Guide,1,800,640,5
+BS0128,2025-03-20,Khulna,Technology,Learn SQL,2,1000,690,5
+BS0469,2025-09-21,Chattogram,Academic,Exam Guide,1,800,640,0
+BS0456,2025-09-16,Dhaka,Children,Animal Tales,2,300,150,5
+BS0157,2025-04-05,Khulna,Technology,Learn SQL,2,1000,690,0
+BS0135,2025-03-24,Chattogram,Academic,Exam Guide,4,800,640,5
+BS0377,2025-08-05,Khulna,Children,Animal Tales,2,300,150,0
+BS0113,2025-03-11,Khulna,Fiction,River Stories,1,400,230,5
+BS0626,2025-11-25,Chattogram,Technology,Excel Basics,2,700,470,15
+BS0162,2025-04-06,Sylhet,Fiction,Night Train,2,500,290,0
+BS0002,2025-01-03,Khulna,Academic,Calculus,2,900,680,5
+BS0167,2025-04-13,Chattogram,Academic,Exam Guide,1,800,640,5
+BS0539,2025-10-25,Dhaka,Fiction,Night Train,2,500,290,10
+BS0161,2025-04-06,Chattogram,Technology,Excel Basics,4,700,470,5
+BS0139,2025-03-26,Sylhet,Children,Animal Tales,2,300,150,0
+BS0466,2025-09-19,Chattogram,Fiction,Night Train,4,500,290,15
+BS0096,2025-03-03,Dhaka,Academic,Calculus,1,900,680,5
+BS0101,2025-03-04,Sylhet,Technology,Learn SQL,1,1000,690,0
+BS0522,2025-10-13,Dhaka,Academic,Calculus,4,900,680,5
+BS0585,2025-11-12,Chattogram,Children,Animal Tales,4,300,150,15
+BS0375,2025-08-05,Chattogram,Fiction,River Stories,2,400,230,5
+BS0647,2025-12-02,Khulna,Fiction,River Stories,4,400,230,20
+BS0480,2025-09-26,Chattogram,Academic,Exam Guide,2,800,640,0
+BS0378,2025-08-06,Dhaka,Children,Animal Tales,2,300,150,0
+BS0077,2025-02-16,Chattogram,Fiction,Night Train,4,500,290,0
+BS0342,2025-07-16,Sylhet,Fiction,Night Train,3,500,290,0
+BS0476,2025-09-25,Chattogram,Fiction,River Stories,2,400,230,0
+BS0685,2025-12-15,Dhaka,Technology,Learn SQL,1,1000,690,10
+BS0016,2025-01-15,Dhaka,Children,Science Kit,1,500,260,5
+BS0275,2025-06-12,Sylhet,Fiction,River Stories,1,400,230,5
+BS0573,2025-11-06,Chattogram,Fiction,River Stories,1,400,230,15
+BS0014,2025-01-14,Dhaka,Academic,Exam Guide,2,800,640,5
+BS0220,2025-05-12,Dhaka,Technology,Learn SQL,2,1000,690,0
+BS0657,2025-12-05,Chattogram,Fiction,River Stories,1,400,230,10
+BS0355,2025-07-23,Dhaka,Children,Animal Tales,2,300,150,15
+BS0264,2025-06-03,Chattogram,Fiction,River Stories,2,400,230,0
+BS0711,2025-12-27,Dhaka,Academic,Exam Guide,1,800,640,10
+BS0166,2025-04-11,Dhaka,Technology,Excel Basics,2,700,470,5
+BS0625,2025-11-25,Dhaka,Fiction,River Stories,1,400,230,5
+BS0586,2025-11-12,Chattogram,Children,Science Kit,2,500,260,5
+BS0457,2025-09-16,Dhaka,Children,Science Kit,4,500,260,10
+BS0394,2025-08-12,Dhaka,Fiction,Night Train,2,500,290,0
+BS0464,2025-09-19,Dhaka,Academic,Exam Guide,2,800,640,5
+BS0051,2025-02-03,Chattogram,Children,Science Kit,1,500,260,5
+BS0582,2025-11-11,Chattogram,Fiction,River Stories,1,400,230,0
+BS0133,2025-03-22,Dhaka,Children,Animal Tales,1,300,150,10
+BS0641,2025-12-01,Sylhet,Fiction,River Stories,1,400,230,20
+BS0593,2025-11-13,Dhaka,Children,Animal Tales,2,300,150,15
+BS0566,2025-11-03,Chattogram,Technology,Excel Basics,2,700,470,0
+BS0199,2025-04-30,Dhaka,Technology,Excel Basics,3,700,470,5
+BS0429,2025-09-01,Dhaka,Technology,Excel Basics,1,700,470,5
+BS0686,2025-12-15,Dhaka,Children,Science Kit,1,500,260,15
+BS0559,2025-10-31,Khulna,Fiction,Night Train,4,500,290,15
+BS0510,2025-10-10,Dhaka,Technology,Learn SQL,3,1000,690,10
+BS0549,2025-10-28,Dhaka,Fiction,Night Train,1,500,290,15
+BS0030,2025-01-22,Khulna,Children,Animal Tales,2,300,150,5
+BS0320,2025-07-03,Khulna,Fiction,River Stories,2,400,230,0
+BS0251,2025-05-30,Dhaka,Academic,Calculus,2,900,680,10
+BS0369,2025-08-03,Chattogram,Children,Animal Tales,3,300,150,5
+BS0192,2025-04-29,Dhaka,Academic,Exam Guide,2,800,640,5
+BS0081,2025-02-19,Chattogram,Fiction,River Stories,1,400,230,10
+BS0313,2025-07-01,Khulna,Fiction,Night Train,1,500,290,5
+BS0660,2025-12-06,Sylhet,Children,Animal Tales,1,300,150,20
+BS0359,2025-07-27,Chattogram,Technology,Learn SQL,1,1000,690,0
+BS0087,2025-02-23,Khulna,Academic,Exam Guide,3,800,640,15
+BS0053,2025-02-05,Chattogram,Children,Science Kit,1,500,260,10
+BS0190,2025-04-27,Dhaka,Fiction,River Stories,2,400,230,10
+BS0710,2025-12-27,Dhaka,Children,Science Kit,2,500,260,15
+BS0605,2025-11-17,Chattogram,Children,Animal Tales,1,300,150,5
+BS0130,2025-03-21,Sylhet,Fiction,Night Train,1,500,290,10
+BS0142,2025-03-27,Chattogram,Fiction,River Stories,1,400,230,0
+BS0387,2025-08-10,Chattogram,Academic,Exam Guide,1,800,640,15
+BS0712,2025-12-27,Dhaka,Fiction,River Stories,1,400,230,20
+BS0419,2025-08-26,Dhaka,Fiction,Night Train,1,500,290,5
+BS0004,2025-01-04,Chattogram,Fiction,River Stories,1,400,230,0
+BS0356,2025-07-24,Dhaka,Fiction,River Stories,2,400,230,5
+BS0244,2025-05-29,Chattogram,Academic,Exam Guide,1,800,640,5
+BS0252,2025-05-30,Dhaka,Fiction,River Stories,1,400,230,5
+BS0044,2025-01-31,Dhaka,Children,Animal Tales,1,300,150,0
+BS0048,2025-02-03,Dhaka,Children,Animal Tales,4,300,150,5
+BS0049,2025-02-03,Dhaka,Fiction,River Stories,1,400,230,0
+BS0495,2025-10-02,Chattogram,Academic,Exam Guide,1,800,640,0
+BS0537,2025-10-24,Chattogram,Children,Science Kit,2,500,260,0
+BS0679,2025-12-13,Dhaka,Fiction,River Stories,2,400,230,20
+BS0689,2025-12-17,Dhaka,Fiction,Night Train,2,500,290,10
+BS0494,2025-10-01,Sylhet,Technology,Excel Basics,1,700,470,5
+BS0462,2025-09-18,Chattogram,Academic,Calculus,3,900,680,0
+BS0151,2025-04-01,Khulna,Technology,Learn SQL,1,1000,690,5
+BS0074,2025-02-15,Chattogram,Children,Science Kit,3,500,260,10
+BS0174,2025-04-17,Chattogram,Children,Animal Tales,4,300,150,0
+BS0083,2025-02-21,Dhaka,Academic,Calculus,3,900,680,5
+BS0215,2025-05-08,Dhaka,Children,Science Kit,4,500,260,5
+BS0546,2025-10-27,Chattogram,Fiction,Night Train,2,500,290,5
+BS0302,2025-06-24,Khulna,Technology,Excel Basics,4,700,470,5
+BS0173,2025-04-16,Sylhet,Technology,Learn SQL,2,1000,690,0
+BS0368,2025-08-02,Sylhet,Fiction,River Stories,3,400,230,0
+BS0232,2025-05-20,Dhaka,Technology,Excel Basics,2,700,470,0
+BS0463,2025-09-19,Chattogram,Academic,Calculus,4,900,680,15
+BS0068,2025-02-13,Dhaka,Fiction,River Stories,2,400,230,5
+BS0310,2025-06-29,Khulna,Academic,Exam Guide,3,800,640,5
+BS0331,2025-07-10,Chattogram,Academic,Calculus,1,900,680,10
+BS0020,2025-01-16,Dhaka,Fiction,Night Train,4,500,290,5
+BS0292,2025-06-21,Dhaka,Fiction,Night Train,1,500,290,5
+BS0027,2025-01-19,Chattogram,Children,Science Kit,2,500,260,0
+BS0221,2025-05-14,Dhaka,Fiction,Night Train,1,500,290,10
+BS0180,2025-04-22,Khulna,Academic,Exam Guide,1,800,640,5
+BS0261,2025-06-02,Dhaka,Academic,Calculus,1,900,680,0
+BS0216,2025-05-08,Chattogram,Fiction,River Stories,2,400,230,5
+BS0004,2025-01-04,Chattogram,Fiction,River Stories,1,400,230,0
+BS0644,2025-12-02,Chattogram,Academic,Calculus,1,900,680,20
+BS0274,2025-06-11,Dhaka,Fiction,Night Train,1,500,290,15
+BS0122,2025-03-16,Sylhet,Fiction,Night Train,4,500,290,5
+BS0642,2025-12-01,Chattogram,Children,Science Kit,2,500,260,20
+BS0428,2025-08-31,Dhaka,Children,Animal Tales,1,300,150,5
+BS0432,2025-09-03,Khulna,Technology,Excel Basics,4,700,470,0
+BS0107,2025-03-09,Chattogram,Academic,Calculus,4,900,680,5
+BS0550,2025-10-28,Sylhet,Academic,Calculus,3,900,680,5
+BS0270,2025-06-07,Chattogram,Fiction,Night Train,4,500,290,10
+BS0497,2025-10-03,Dhaka,Technology,Learn SQL,1,1000,690,10
+BS0365,2025-07-31,Khulna,Technology,Excel Basics,4,700,470,5
+BS0050,2025-02-03,Dhaka,Fiction,River Stories,3,400,230,10
+BS0716,2025-12-28,Dhaka,Children,Animal Tales,1,300,150,15
+BS0643,2025-12-01,Khulna,Children,Animal Tales,3,300,150,20
+BS0073,2025-02-15,Dhaka,Children,Animal Tales,3,300,150,0
+BS0209,2025-05-04,Chattogram,Fiction,River Stories,2,400,230,15
+BS0619,2025-11-23,Chattogram,Fiction,River Stories,4,400,230,10
+BS0127,2025-03-19,Khulna,Technology,Learn SQL,4,1000,690,10
+BS0237,2025-05-24,Dhaka,Fiction,River Stories,2,400,230,5
+BS0148,2025-03-30,Dhaka,Academic,Calculus,4,900,680,15
+BS0179,2025-04-20,Sylhet,Children,Animal Tales,2,300,150,0
+BS0235,2025-05-21,Dhaka,Fiction,River Stories,3,400,230,10
+BS0508,2025-10-08,Chattogram,Children,Science Kit,2,500,260,0
+BS0003,2025-01-04,Sylhet,Academic,Exam Guide,2,800,640,10
+BS0347,2025-07-18,Dhaka,Children,Science Kit,2,500,260,15
+BS0090,2025-02-24,Dhaka,Technology,Learn SQL,4,1000,690,0
+BS0701,2025-12-23,Sylhet,Academic,Calculus,2,900,680,10
+BS0622,2025-11-24,Chattogram,Children,Animal Tales,1,300,150,10
+BS0282,2025-06-14,Chattogram,Fiction,River Stories,4,400,230,15
+BS0333,2025-07-10,Sylhet,Fiction,River Stories,2,400,230,5
+BS0705,2025-12-25,Chattogram,Academic,Exam Guide,1,800,640,15
+BS0502,2025-10-06,Dhaka,Academic,Calculus,1,900,680,0
+BS0376,2025-08-05,Chattogram,Fiction,Night Train,2,500,290,5
+BS0038,2025-01-26,Dhaka,Technology,Learn SQL,2,1000,690,10
+BS0491,2025-09-30,Dhaka,Academic,Calculus,1,900,680,0
+BS0134,2025-03-23,Dhaka,Children,Animal Tales,4,300,150,15
+BS0271,2025-06-08,Dhaka,Academic,Exam Guide,4,800,640,0
+BS0397,2025-08-13,Khulna,Fiction,River Stories,2,400,230,10
+BS0241,2025-05-27,Dhaka,Academic,Calculus,2,900,680,10
+BS0596,2025-11-14,Dhaka,Children,Science Kit,2,500,260,0
+BS0481,2025-09-26,Sylhet,Children,Science Kit,1,500,260,0
+BS0430,2025-09-02,Chattogram,Children,Science Kit,2,500,260,0
+BS0544,2025-10-26,Dhaka,Children,Science Kit,2,500,260,5
+BS0403,2025-08-17,Dhaka,Academic,Exam Guide,2,800,640,5
+BS0532,2025-10-22,Chattogram,Academic,Exam Guide,1,800,640,10
+BS0175,2025-04-19,Sylhet,Academic,Calculus,1,900,680,0
+BS0240,2025-05-26,Dhaka,Technology,Learn SQL,2,1000,690,10
+BS0268,2025-06-07,Dhaka,Fiction,Night Train,1,500,290,5
+BS0168,2025-04-13,Khulna,Academic,Calculus,1,900,680,10
+BS0487,2025-09-29,Khulna,Academic,Exam Guide,1,800,640,5
+BS0150,2025-04-01,Chattogram,Technology,Learn SQL,2,1000,690,0
+BS0086,2025-02-23,Chattogram,Children,Science Kit,2,500,260,10
+BS0511,2025-10-10,Dhaka,Fiction,River Stories,1,400,230,5
+BS0178,2025-04-20,Dhaka,Children,Science Kit,1,500,260,15
+BS0242,2025-05-27,Dhaka,Technology,Excel Basics,2,700,470,10
+BS0037,2025-01-25,Chattogram,Fiction,Night Train,2,500,290,10
+BS0117,2025-03-12,Khulna,Fiction,River Stories,2,400,230,15
+BS0273,2025-06-10,Dhaka,Academic,Calculus,4,900,680,15
+BS0672,2025-12-11,Sylhet,Children,Animal Tales,1,300,150,20
+BS0513,2025-10-10,Dhaka,Academic,Exam Guide,4,800,640,5
+BS0420,2025-08-26,Sylhet,Fiction,River Stories,2,400,230,15
+BS0057,2025-02-06,Sylhet,Academic,Calculus,1,900,680,5
+BS0507,2025-10-07,Chattogram,Fiction,Night Train,2,500,290,0
+BS0185,2025-04-25,Dhaka,Technology,Learn SQL,1,1000,690,5
+BS0218,2025-05-11,Chattogram,Academic,Calculus,4,900,680,15
+BS0033,2025-01-23,Khulna,Fiction,River Stories,1,400,230,15
+BS0635,2025-11-30,Sylhet,Technology,Learn SQL,1,1000,690,15
+BS0250,2025-05-30,Khulna,Technology,Learn SQL,3,1000,690,5
+BS0627,2025-11-26,Dhaka,Fiction,River Stories,3,400,230,5
+BS0477,2025-09-25,Chattogram,Academic,Exam Guide,2,800,640,5
+BS0373,2025-08-05,Dhaka,Academic,Calculus,1,900,680,5
+BS0066,2025-02-10,Dhaka,Fiction,River Stories,3,400,230,10
+BS0280,2025-06-13,Sylhet,Fiction,River Stories,2,400,230,10
+BS0186,2025-04-25,Khulna,Fiction,River Stories,3,400,230,15
+BS0665,2025-12-08,Dhaka,Academic,Calculus,1,900,680,10
+BS0421,2025-08-26,Dhaka,Fiction,River Stories,4,400,230,0
+BS0525,2025-10-13,Dhaka,Fiction,Night Train,3,500,290,0
+BS0695,2025-12-20,Dhaka,Technology,Learn SQL,1,1000,690,20
+BS0119,2025-03-15,Chattogram,Academic,Calculus,1,900,680,10
+BS0062,2025-02-08,Dhaka,Fiction,River Stories,1,400,230,10
+BS0715,2025-12-28,Dhaka,Academic,Calculus,4,900,680,15
+BS0021,2025-01-17,Dhaka,Children,Science Kit,1,500,260,0
+BS0395,2025-08-12,Dhaka,Fiction,River Stories,2,400,230,0
+BS0551,2025-10-28,Chattogram,Fiction,Night Train,4,500,290,5
+BS0629,2025-11-27,Sylhet,Fiction,River Stories,4,400,230,0
+BS0468,2025-09-21,Sylhet,Academic,Calculus,1,900,680,10
+BS0277,2025-06-12,Khulna,Fiction,Night Train,2,500,290,0
+BS0247,2025-05-30,Dhaka,Academic,Exam Guide,1,800,640,5
+BS0416,2025-08-24,Chattogram,Fiction,River Stories,1,400,230,0
+BS0718,2025-12-31,Dhaka,Children,Science Kit,1,500,260,20
+BS0118,2025-03-14,Chattogram,Fiction,Night Train,2,500,290,15
+BS0564,2025-11-02,Sylhet,Technology,Excel Basics,2,700,470,5
+BS0205,2025-05-03,Khulna,Academic,Exam Guide,2,800,640,15
+BS0335,2025-07-13,Chattogram,Fiction,Night Train,2,500,290,15
+BS0535,2025-10-23,Khulna,Academic,Calculus,1,900,680,10
+BS0473,2025-09-23,Chattogram,Fiction,River Stories,1,400,230,0
+BS0145,2025-03-28,Dhaka,Academic,Exam Guide,2,800,640,0
+BS0203,2025-05-01,Dhaka,Fiction,River Stories,1,400,230,15
+BS0109,2025-03-10,Sylhet,Technology,Learn SQL,3,1000,690,5
+BS0536,2025-10-23,Dhaka,Children,Science Kit,2,500,260,5
+BS0257,2025-06-02,Sylhet,Fiction,River Stories,1,400,230,5
+BS0204,2025-05-01,Chattogram,Fiction,Night Train,2,500,290,5
+BS0512,2025-10-10,Dhaka,Children,Animal Tales,2,300,150,10
+BS0354,2025-07-23,Dhaka,Fiction,River Stories,2,400,230,0
+BS0578,2025-11-09,Sylhet,Academic,Calculus,2,900,680,0
+BS0085,2025-02-22,Dhaka,Children,Animal Tales,2,300,150,5
+BS0401,2025-08-16,Sylhet,Fiction,Night Train,4,500,290,5
+BS0314,2025-07-01,Dhaka,Fiction,River Stories,1,400,230,0
+BS0560,2025-11-01,Chattogram,Fiction,River Stories,2,400,230,0
+BS0343,2025-07-17,Dhaka,Fiction,Night Train,2,500,290,0
+BS0414,2025-08-23,Dhaka,Technology,Learn SQL,3,1000,690,0
+BS0683,2025-12-15,Chattogram,Academic,Exam Guide,2,800,640,15
+BS0616,2025-11-22,Chattogram,Technology,Excel Basics,1,700,470,5
+BS0334,2025-07-11,Sylhet,Academic,Exam Guide,4,800,640,5
+BS0422,2025-08-27,Dhaka,Academic,Calculus,4,900,680,5
+BS0669,2025-12-09,Dhaka,Academic,Calculus,2,900,680,15
+BS0366,2025-07-31,Dhaka,Technology,Learn SQL,1,1000,690,5
+BS0023,2025-01-18,Chattogram,Fiction,Night Train,1,500,290,10
+BS0042,2025-01-29,Sylhet,Technology,Learn SQL,2,1000,690,15
+BS0095,2025-03-02,Dhaka,Academic,Exam Guide,3,800,640,0
+BS0350,2025-07-20,Dhaka,Technology,Excel Basics,1,700,470,5
+BS0600,2025-11-15,Dhaka,Technology,Learn SQL,3,1000,690,5
+BS0501,2025-10-05,Chattogram,Fiction,River Stories,2,400,230,0
+BS0615,2025-11-21,Chattogram,Fiction,River Stories,1,400,230,0
+BS0088,2025-02-24,Dhaka,Academic,Exam Guide,1,800,640,0
+BS0632,2025-11-29,Dhaka,Academic,Calculus,3,900,680,15
+BS0640,2025-12-01,Dhaka,Children,Science Kit,4,500,260,20
+BS0527,2025-10-16,Chattogram,Fiction,River Stories,1,400,230,5
+BS0288,2025-06-19,Dhaka,Children,Science Kit,1,500,260,15
+BS0478,2025-09-25,Chattogram,Academic,Calculus,2,900,680,0
+BS0046,2025-02-01,Dhaka,Technology,Learn SQL,1,1000,690,5
+BS0234,2025-05-21,Sylhet,Children,Science Kit,2,500,260,0
+BS0028,2025-01-20,Chattogram,Fiction,River Stories,2,400,230,15
+BS0599,2025-11-15,Dhaka,Fiction,River Stories,1,400,230,0
+BS0440,2025-09-08,Dhaka,Academic,Exam Guide,1,800,640,5
+BS0621,2025-11-23,Chattogram,Technology,Excel Basics,4,700,470,10
+BS0383,2025-08-08,Sylhet,Children,Science Kit,4,500,260,5
+BS0531,2025-10-20,Dhaka,Technology,Learn SQL,3,1000,690,0
+BS0436,2025-09-05,Dhaka,Fiction,Night Train,2,500,290,5
+BS0655,2025-12-04,Dhaka,Academic,Calculus,3,900,680,10
+BS0091,2025-02-25,Dhaka,Fiction,Night Train,2,500,290,5
+BS0691,2025-12-19,Sylhet,Academic,Calculus,1,900,680,20
+BS0568,2025-11-04,Sylhet,Fiction,Night Train,1,500,290,0
+BS0427,2025-08-29,Dhaka,Fiction,Night Train,1,500,290,0
+BS0570,2025-11-05,Chattogram,Academic,Exam Guide,2,800,640,5
+BS0116,2025-03-12,Chattogram,Fiction,River Stories,1,400,230,5
+BS0486,2025-09-29,Dhaka,Academic,Calculus,4,900,680,15
+BS0410,2025-08-21,Sylhet,Technology,Excel Basics,2,700,470,5
+BS0181,2025-04-22,Khulna,Children,Science Kit,3,500,260,5
+BS0052,2025-02-04,Sylhet,Technology,Learn SQL,3,1000,690,15
+BS0266,2025-06-04,Dhaka,Fiction,Night Train,1,500,290,15
+BS0385,2025-08-09,Dhaka,Academic,Exam Guide,2,800,640,5
+BS0515,2025-10-11,Sylhet,Academic,Exam Guide,4,800,640,15
+BS0265,2025-06-04,Chattogram,Academic,Exam Guide,1,800,640,0
+BS0694,2025-12-20,Dhaka,Fiction,River Stories,1,400,230,20
+BS0590,2025-11-13,Khulna,Fiction,Night Train,2,500,290,5
+BS0697,2025-12-22,Sylhet,Technology,Excel Basics,4,700,470,10
+BS0656,2025-12-04,Dhaka,Technology,Excel Basics,3,700,470,10
+BS0475,2025-09-25,Sylhet,Technology,Learn SQL,1,1000,690,5
+BS0637,2025-12-01,Dhaka,Technology,Learn SQL,1,1000,690,20
+BS0713,2025-12-28,Chattogram,Fiction,Night Train,1,500,290,20
+BS0490,2025-09-29,Khulna,Academic,Exam Guide,1,800,640,0
+BS0348,2025-07-19,Chattogram,Fiction,River Stories,1,400,230,5
+BS0111,2025-03-10,Chattogram,Technology,Learn SQL,1,1000,690,0
+BS0323,2025-07-04,Sylhet,Technology,Learn SQL,1,1000,690,10
+BS0137,2025-03-25,Sylhet,Fiction,Night Train,2,500,290,10
+BS0125,2025-03-18,Sylhet,Technology,Excel Basics,3,700,470,15
+BS0078,2025-02-16,Dhaka,Academic,Calculus,2,900,680,10
+BS0015,2025-01-14,Sylhet,Academic,Exam Guide,1,800,640,5
+BS0645,2025-12-02,Chattogram,Academic,Calculus,1,900,680,15
+BS0610,2025-11-18,Dhaka,Children,Animal Tales,4,300,150,0
+BS0500,2025-10-05,Sylhet,Technology,Learn SQL,4,1000,690,0
+BS0547,2025-10-27,Dhaka,Academic,Calculus,1,900,680,5
+BS0431,2025-09-02,Sylhet,Academic,Calculus,2,900,680,5
+BS0278,2025-06-12,Khulna,Technology,Learn SQL,2,1000,690,0
+BS0041,2025-01-28,Chattogram,Children,Science Kit,1,500,260,5
+BS0699,2025-12-22,Dhaka,Fiction,Night Train,1,500,290,15
+BS0171,2025-04-14,Chattogram,Academic,Calculus,4,900,680,10
+BS0289,2025-06-19,Chattogram,Academic,Exam Guide,4,800,640,15
+BS0009,2025-01-08,Dhaka,Academic,Calculus,1,900,680,10
+BS0160,2025-04-06,Dhaka,Fiction,River Stories,1,400,230,10
+BS0594,2025-11-14,Chattogram,Technology,Learn SQL,4,1000,690,0
+BS0545,2025-10-26,Khulna,Academic,Calculus,1,900,680,5
+BS0344,2025-07-18,Chattogram,Children,Science Kit,3,500,260,0
+BS0281,2025-06-13,Sylhet,Technology,Excel Basics,2,700,470,15
+BS0327,2025-07-08,Sylhet,Academic,Exam Guide,1,800,640,5
+BS0379,2025-08-06,Dhaka,Technology,Excel Basics,2,700,470,5
+BS0013,2025-01-13,Sylhet,Children,Science Kit,1,500,260,0

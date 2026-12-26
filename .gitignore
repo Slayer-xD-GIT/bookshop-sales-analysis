@@ -1,0 +1,13 @@
+~$*
+*.tmp
+*.log
+.env
+.env.*
+*.pbix
+**/.pbi/
+**/*.abf
+**/localSettings.json
+__pycache__/
+practice/
+Thumbs.db
+.DS_Store
